@@ -1,0 +1,217 @@
+fileFormatVersion: 2
+guid: b045422ac1d1442419968cd0def1c4a4
+timeCreated: 1495395192
+licenseType: Free
+ModelImporter:
+  serializedVersion: 19
+  fileIDToRecycleName:
+    100000: Bip01_Head
+    100002: Bip01_L_Calf
+    100004: Bip01_L_Foot
+    100006: Bip01_L_HorseLink
+    100008: Bip01_L_Thigh
+    100010: Bip01_L_Toe0
+    100012: Bip01_L_Toe01
+    100014: Bip01_L_Toe1
+    100016: Bip01_L_Toe11
+    100018: Bip01_L_Toe2
+    100020: Bip01_L_Toe21
+    100022: Bip01_L_Toe3
+    100024: Bip01_L_Toe31
+    100026: Bip01_Neck
+    100028: Bip01_Neck1
+    100030: Bip01_Pelvis
+    100032: Bip01_R_Calf
+    100034: Bip01_R_Foot
+    100036: Bip01_R_HorseLink
+    100038: Bip01_R_Thigh
+    100040: Bip01_R_Toe0
+    100042: Bip01_R_Toe01
+    100044: Bip01_R_Toe1
+    100046: Bip01_R_Toe11
+    100048: Bip01_R_Toe2
+    100050: Bip01_R_Toe21
+    100052: Bip01_R_Toe3
+    100054: Bip01_R_Toe31
+    100056: Bip01_Spine
+    100058: Bip01_Spine1
+    100060: BN_Eye_L_01
+    100062: BN_Eye_L_02
+    100064: BN_Eye_R_01
+    100066: BN_Eye_R_02
+    100068: BN_Fur_01
+    100070: BN_Fur_02
+    100072: BN_Fur_03
+    100074: BN_Fur_04
+    100076: BN_Fur_05
+    100078: BN_Jaw
+    100080: BN_Tail_01
+    100082: BN_Tail_02
+    100084: BN_Tail_03
+    100086: BN_Tail_04
+    100088: BN_Tail_05
+    100090: BN_Tail_06
+    100092: BN_Tail_07
+    100094: BN_Wing_L_01
+    100096: BN_Wing_L_02
+    100098: BN_Wing_L_03
+    100100: BN_Wing_L_04
+    100102: BN_Wing_L_05
+    100104: BN_Wing_L_06
+    100106: BN_Wing_L_07
+    100108: BN_Wing_R_01
+    100110: BN_Wing_R_02
+    100112: BN_Wing_R_03
+    100114: BN_Wing_R_04
+    100116: BN_Wing_R_05
+    100118: BN_Wing_R_06
+    100120: BN_Wing_R_07
+    100122: NParrot
+    100124: Null
+    100126: //RootNode
+    100128: Parrot_A01
+    400000: Bip01_Head
+    400002: Bip01_L_Calf
+    400004: Bip01_L_Foot
+    400006: Bip01_L_HorseLink
+    400008: Bip01_L_Thigh
+    400010: Bip01_L_Toe0
+    400012: Bip01_L_Toe01
+    400014: Bip01_L_Toe1
+    400016: Bip01_L_Toe11
+    400018: Bip01_L_Toe2
+    400020: Bip01_L_Toe21
+    400022: Bip01_L_Toe3
+    400024: Bip01_L_Toe31
+    400026: Bip01_Neck
+    400028: Bip01_Neck1
+    400030: Bip01_Pelvis
+    400032: Bip01_R_Calf
+    400034: Bip01_R_Foot
+    400036: Bip01_R_HorseLink
+    400038: Bip01_R_Thigh
+    400040: Bip01_R_Toe0
+    400042: Bip01_R_Toe01
+    400044: Bip01_R_Toe1
+    400046: Bip01_R_Toe11
+    400048: Bip01_R_Toe2
+    400050: Bip01_R_Toe21
+    400052: Bip01_R_Toe3
+    400054: Bip01_R_Toe31
+    400056: Bip01_Spine
+    400058: Bip01_Spine1
+    400060: BN_Eye_L_01
+    400062: BN_Eye_L_02
+    400064: BN_Eye_R_01
+    400066: BN_Eye_R_02
+    400068: BN_Fur_01
+    400070: BN_Fur_02
+    400072: BN_Fur_03
+    400074: BN_Fur_04
+    400076: BN_Fur_05
+    400078: BN_Jaw
+    400080: BN_Tail_01
+    400082: BN_Tail_02
+    400084: BN_Tail_03
+    400086: BN_Tail_04
+    400088: BN_Tail_05
+    400090: BN_Tail_06
+    400092: BN_Tail_07
+    400094: BN_Wing_L_01
+    400096: BN_Wing_L_02
+    400098: BN_Wing_L_03
+    400100: BN_Wing_L_04
+    400102: BN_Wing_L_05
+    400104: BN_Wing_L_06
+    400106: BN_Wing_L_07
+    400108: BN_Wing_R_01
+    400110: BN_Wing_R_02
+    400112: BN_Wing_R_03
+    400114: BN_Wing_R_04
+    400116: BN_Wing_R_05
+    400118: BN_Wing_R_06
+    400120: BN_Wing_R_07
+    400122: NParrot
+    400124: Null
+    400126: //RootNode
+    400128: Parrot_A01
+    4300000: Parrot_A01
+    7400000: Default Take
+    7400002: FlyIdle2_NoOffset_001
+    7400004: NParrot_001_Original_import_Original_import
+    7400006: NParrotAction_004
+    7400008: NParrot_Take_001_BaseLayer
+    7400010: NParrot_Take_001_BaseLayer_001
+    7400012: NParrot_Take_001_BaseLayer_002
+    9500000: //RootNode
+    13700000: Parrot_A01
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    importBlendShapes: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    rootMotionBoneRotation: {x: 0, y: 0, z: 0, w: 1}
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 2
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
