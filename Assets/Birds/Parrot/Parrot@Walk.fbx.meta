@@ -1,6 +1,6 @@
 fileFormatVersion: 2
 guid: c654a343aa02b0145a07880b34ee9412
-timeCreated: 1495395192
+timeCreated: 1495396269
 licenseType: Free
 ModelImporter:
   serializedVersion: 19
@@ -91,8 +91,8 @@ ModelImporter:
     100166: BN_Wing_R_06
     100168: BN_Wing_R_07
     100170: BN_Wing_R_07_end
-    100172: NParrot
-    100174: //RootNode
+    100172: //RootNode
+    100174: NParrot
     100176: Parrot_A01
     400000: Bip01_Head
     400002: Bip01_L_Calf
@@ -180,9 +180,11 @@ ModelImporter:
     400166: BN_Wing_R_06
     400168: BN_Wing_R_07
     400170: BN_Wing_R_07_end
-    400172: NParrot
-    400174: //RootNode
+    400172: //RootNode
+    400174: NParrot
     400176: Parrot_A01
+    2300000: //RootNode
+    3300000: //RootNode
     4300000: Parrot_A01
     7400000: Original import
     9500000: //RootNode
